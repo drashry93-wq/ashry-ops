@@ -1,4 +1,4 @@
-var C = 'ashry-ops-v3';
+var C = 'ashry-ops-v4';
 var F = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(C).then(function (c) { return c.addAll(F); }).then(function () { return self.skipWaiting(); }));
